@@ -1,1 +1,1 @@
-# vbs-script
+MUST EXTRACT BEFORE RUNNING
